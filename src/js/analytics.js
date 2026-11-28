@@ -10,7 +10,7 @@
      searchConsole   : Google Search Console verification code. Filling this
                        in injects the <meta name="google-site-verification">
                        tag. Search Console can also verify by DNS or by the
-                       existing sitemap — add the tag here only if you want
+                       existing sitemap : add the tag here only if you want
                        the meta-tag method.
 
    Google Tag Manager is not used; GA4 is loaded directly so the site stays
@@ -42,7 +42,7 @@
     });
   }
 
-  // Plausible — cookieless, privacy-friendly, DNT respected by the script.
+  // Plausible : cookieless, privacy-friendly, DNT respected by the script.
   if (CFG.plausibleDomain && !DNT) {
     inject('script', {
       defer: '',
@@ -51,7 +51,7 @@
     });
   }
 
-  // Google Analytics 4 — loaded async, anonymised IP by default.
+  // Google Analytics 4 : loaded async, anonymised IP by default.
   if (CFG.ga4MeasurementId && !DNT) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };

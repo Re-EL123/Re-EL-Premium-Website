@@ -4,7 +4,7 @@
   --re-yellow:#D6AE01;        /* logo gold */
   --re-yellow-soft:#EEDF99;   /* gold tint for gradients */
   --re-navy:#1E3A6E;          /* brand navy */
-  --re-blue:#2F5EBB;          /* secondary accent — graphics & data only */
+  --re-blue:#2F5EBB;          /* secondary accent : graphics & data only */
 
   /* ---- surfaces, lightest lift last ---- */
   --re-black:#080B12;         /* base canvas */
@@ -12,7 +12,7 @@
   --re-surface:#141E3C;       /* card surface */
   --re-surface-hi:#1A2648;    /* card hover */
   --re-slate:#243356;         /* muted navy */
-  --re-deep:#05070D;          /* deepest — footer & full-screen overlays */
+  --re-deep:#05070D;          /* deepest : footer & full-screen overlays */
 
   /* ---- lines & text ---- */
   --re-glow:rgba(214,174,1,.35);
@@ -112,7 +112,7 @@ input,select,textarea{font-family:inherit;}
   border-radius:50%;
   display:none;
 }
-/* Centring is handled in JS via xPercent/yPercent — do not add a CSS
+/* Centring is handled in JS via xPercent/yPercent : do not add a CSS
    transform here or GSAP will overwrite the offset. */
 .cursor-ring{ width:36px; height:36px; border:1px solid var(--re-yellow); transition:width .25s, height .25s, border-color .25s, background .25s;}
 .cursor-dot{ width:6px; height:6px; background:var(--re-yellow); }
@@ -439,7 +439,7 @@ input,select,textarea{font-family:inherit;}
   opacity:.78;
   filter:saturate(.6) contrast(1.05) brightness(1.4);
 }
-/* This backdrop is a 640px source upscaled to full bleed — keep it quieter
+/* This backdrop is a 640px source upscaled to full bleed : keep it quieter
    so brightening doesn't erode text contrast. */
 #ai .section-media img{opacity:.5; filter:saturate(.6) contrast(1.08) brightness(1.15);}
 .section-media::after{
@@ -492,7 +492,7 @@ input,select,textarea{font-family:inherit;}
   transform:scaleX(0); transform-origin:0 50%;
 }
 /* Pure CSS, no JS and no GSAP: the bar tracks the scroll position directly.
-   Browsers without animation-timeline keep it at scaleX(0) — invisible. */
+   Browsers without animation-timeline keep it at scaleX(0) : invisible. */
 @supports (animation-timeline: scroll()){
   .scroll-progress{animation:re-progress linear both; animation-timeline:scroll(root block);}
 }
@@ -511,7 +511,7 @@ input,select,textarea{font-family:inherit;}
   .footer-grid{grid-template-columns:1fr 1fr;}
 }
 /* The constellation relies on percentage-positioned pills inside a fixed
-   8:5 box, which overflows on narrow screens — switch to a plain grid. */
+   8:5 box, which overflows on narrow screens : switch to a plain grid. */
 @media(max-width:700px){
   .constellation{aspect-ratio:auto; display:grid; grid-template-columns:repeat(2,1fr); gap:12px;}
   .constellation-lines{display:none;}
@@ -688,7 +688,7 @@ input,select,textarea{font-family:inherit;}
 .--color-white{color:var(--color-white)}
 
 /* ============================================================
-   RE-EL V2 — BETTER WORLD PRODUCT SYSTEM (2026-11)
+   RE-EL V2 : BETTER WORLD PRODUCT SYSTEM (2026-11)
    ============================================================ */
 :root{
   --acc-clock:#34D399;
@@ -824,7 +824,7 @@ input,select,textarea{font-family:inherit;}
 }
 
 /* ============================================================
-   LIGHT SECTIONS — white, blue, yellow, breathing room (V2.2)
+   LIGHT SECTIONS : white, blue, yellow, breathing room (V2.2)
    Dark was overused; alternating light keeps premium feel without heaviness.
    ============================================================ */
 .section-light{
@@ -1016,7 +1016,7 @@ input,select,textarea{font-family:inherit;}
 }
 
 /* ============================================================
-   CORPORATE NAV + MOBILE MENU — light to match template (V3.1)
+   CORPORATE NAV + MOBILE MENU : light to match template (V3.1)
    ============================================================ */
 .nav{background:rgba(255,255,255,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid #E6EBF5;}
 .nav.scrolled{background:rgba(255,255,255,.96);border-bottom:1px solid rgba(214,174,1,.35);box-shadow:0 8px 28px rgba(15,23,48,.07);}
@@ -1029,7 +1029,7 @@ input,select,textarea{font-family:inherit;}
 .nav-drop-menu a:hover{background:#FFF8E1;color:#0A1224;}
 .menu-btn span{background:#0A1224;}
 
-/* Mobile menu — light to match */
+/* Mobile menu : light to match */
 .mobile-menu{background:#FFFFFF;}
 .mobile-menu nav a{color:#0A1224;}
 .mobile-menu nav a:hover,.mobile-menu nav a:focus-visible{color:#B89301;}
@@ -1038,7 +1038,7 @@ input,select,textarea{font-family:inherit;}
 .mobile-menu-footer p{color:#0A1224;}
 
 /* ============================================================
-   COLOR CONSISTENCY FIX (V3.2) — every light section: dark text,
+   COLOR CONSISTENCY FIX (V3.2) : every light section: dark text,
    white cards, blue accents, yellow only for CTAs/markers.
    ============================================================ */
 .corp-hero, .team-strip, .corp-services, .corp-projects, .corp-about,
@@ -1051,7 +1051,7 @@ input,select,textarea{font-family:inherit;}
   color:var(--ink);
 }
 .corp-services, .corp-about, .corp-testimonials{background-color:#F7F9FF;}
-/* Eyebrows: yellow is unreadable on white — use blue */
+/* Eyebrows: yellow is unreadable on white : use blue */
 .corp-hero .eyebrow, .team-strip .eyebrow, .corp-services .eyebrow,
 .corp-projects .eyebrow, .corp-about .eyebrow, .corp-partners .eyebrow,
 .corp-testimonials .eyebrow, .corp-blog .eyebrow, .cta-section.section-light .eyebrow{
@@ -1087,7 +1087,7 @@ input,select,textarea{font-family:inherit;}
 /* Contact meta links on light */
 .section-light .contact-meta a{color:#1E3A6E;}
 .section-light .contact-meta a:hover{color:#2F5EBB;}
-/* Image-top pattern (navy/blue) already yellow-on-navy — no change */
+/* Image-top pattern (navy/blue) already yellow-on-navy : no change */
 
 /* Hero photo (Pexels) in corporate visual */
 .corp-visual .hero-photo{
@@ -1095,7 +1095,7 @@ input,select,textarea{font-family:inherit;}
   aspect-ratio:16/9;object-fit:cover;border:1px solid rgba(255,255,255,.18);
 }
 
-/* Results section — textured photo background (Pexels steve) with white wash */
+/* Results section : textured photo background (Pexels steve) with white wash */
 .corp-testimonials{
   background-image:linear-gradient(180deg,rgba(244,247,255,.96) 0%,rgba(244,247,255,.88) 100%),url("/assets/img/bg-results.jpg");
   background-size:cover;background-position:center;background-attachment:fixed;
@@ -1105,7 +1105,7 @@ input,select,textarea{font-family:inherit;}
   .corp-testimonials{background-attachment:scroll;}
 }
 
-/* FAQ (Common Questions) — same textured photo background as Results */
+/* FAQ (Common Questions) : same textured photo background as Results */
 #faq{
   background-image:linear-gradient(180deg,rgba(244,247,255,.96) 0%,rgba(244,247,255,.88) 100%),url("/assets/img/bg-results.jpg");
   background-size:cover;background-position:center;background-attachment:fixed;
@@ -1114,7 +1114,7 @@ input,select,textarea{font-family:inherit;}
   #faq{background-attachment:scroll;}
 }
 
-/* Textured section backgrounds (V3.7) — white wash keeps text readable */
+/* Textured section backgrounds (V3.7) : white wash keeps text readable */
 #contact{
   background-image:linear-gradient(180deg,rgba(244,247,255,.96) 0%,rgba(244,247,255,.9) 100%),url("/assets/img/bg-contact.jpg");
   background-size:cover;background-position:center;background-attachment:fixed;
@@ -1135,7 +1135,7 @@ input,select,textarea{font-family:inherit;}
 .partner-pill{display:flex;align-items:center;gap:10px;padding:10px 18px;}
 .partner-pill img{height:36px;width:auto;object-fit:contain;}
 
-/* Stats cards fix (V3.8) — labels were white on white */
+/* Stats cards fix (V3.8) : labels were white on white */
 #results .stat, .corp-testimonials .stat{
   background:#FFFFFF;border:1px solid #E1E8F5;
   box-shadow:0 6px 24px rgba(15,23,48,.06);
@@ -1153,7 +1153,7 @@ input,select,textarea{font-family:inherit;}
   .corp-hero{background-attachment:scroll;}
 }
 
-/* Motion graphics (V3.9) — badges, ken-burns, tilt targets */
+/* Motion graphics (V3.9) : badges, ken-burns, tilt targets */
 .corp-visual{overflow:visible;}
 .float-badge{
   position:absolute;z-index:3;background:#FFFFFF;color:#0A1224;
@@ -1172,7 +1172,7 @@ input,select,textarea{font-family:inherit;}
   .float-badge,.hero-photo{animation:none;}
 }
 
-/* Animated "we can build" — golden shimmer while cycling */
+/* Animated "we can build" : golden shimmer while cycling */
 .word-cycle{
   color:#B89301;
   background:linear-gradient(90deg,#B89301 0%,#F6C945 45%,#B89301 100%);
@@ -1184,7 +1184,7 @@ input,select,textarea{font-family:inherit;}
 }
 @keyframes goldShine{to{background-position:200% center;}}
 
-/* Nav dropdown fix (V3.10) — light menu, aligned items */
+/* Nav dropdown fix (V3.10) : light menu, aligned items */
 .nav-links{align-items:center;}
 .nav-drop{display:inline-flex;align-items:center;line-height:1;}
 .nav-drop > a{padding:4px 0;line-height:1.4;}
@@ -1196,7 +1196,7 @@ input,select,textarea{font-family:inherit;}
 .nav-drop-menu a small{color:#2F5EBB;}
 .nav-drop-menu a:hover{background:#FFF8E1;}
 
-/* SERVICES carousel (V3.11) — swipeable, snap, arrows + dots */
+/* SERVICES carousel (V3.11) : swipeable, snap, arrows + dots */
 .svc-grid{
   display:flex;flex-wrap:nowrap;overflow-x:auto;gap:24px;
   scroll-snap-type:x mandatory;padding:8px 4px 24px;
@@ -1217,7 +1217,7 @@ input,select,textarea{font-family:inherit;}
 .carousel-dot{width:9px;height:9px;border-radius:50%;background:#CBD7EF;transition:background .25s,transform .25s;}
 .carousel-dot.is-active{background:#D6AE01;transform:scale(1.35);}
 
-/* Carousel scroll cues (V3.12) — edge fades + swipe hint + hover life */
+/* Carousel scroll cues (V3.12) : edge fades + swipe hint + hover life */
 .svc-grid{
   -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 56px),transparent 100%);
   mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 56px),transparent 100%);
@@ -1307,7 +1307,7 @@ input,select,textarea{font-family:inherit;}
   .orbit-card{width:240px;margin-left:-120px;}
 }
 
-/* MOTION POSTER for SERVICES (V3.15) — continuous marquee */
+/* MOTION POSTER for SERVICES (V3.15) : continuous marquee */
 .poster-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 48px,#000 calc(100% - 48px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 48px,#000 calc(100% - 48px),transparent 100%);}
 .poster-track{display:flex;gap:24px;width:max-content;animation:posterMarquee 28s linear infinite;}
 .poster-wrap:hover .poster-track{animation-play-state:paused;}

@@ -123,14 +123,14 @@ def page(path, title, description, body, ld_nodes, og_type="website"):
         meta("og:image:type", "image/png", prop=True),
         meta("og:image:width", "1200", prop=True),
         meta("og:image:height", "630", prop=True),
-        meta("og:image:alt", "Re-EL — technology that moves businesses forward.", prop=True),
+        meta("og:image:alt", "Re-EL. Technology that moves businesses forward.", prop=True),
         "",
         "<!-- Twitter -->",
         meta("twitter:card", "summary_large_image"),
         meta("twitter:title", title),
         meta("twitter:description", description),
         meta("twitter:image", f"{SITE}/assets/img/og-image.png"),
-        meta("twitter:image:alt", "Re-EL — technology that moves businesses forward."),
+        meta("twitter:image:alt", "Re-EL. Technology that moves businesses forward."),
         "",
         localize(ASSETS),
         "<!-- Structured data -->",
@@ -196,10 +196,10 @@ SERVICES = [
     dict(
         slug="software-development", name="Software",
         title="Custom Software Development in South Africa | Re-EL",
-        desc="Custom platforms, business systems and internal tools built around how your company actually works — designed, engineered and supported by Re-EL.",
+        desc="Custom platforms, business systems and internal tools built around how your company actually works. Designed, engineered and supported by Re-EL.",
         lead="Custom platforms, business systems and internal tools built around how your company actually works.",
         intro=[
-            "Most businesses do not need another off-the-shelf product with a subscription attached. They need a system that matches the way their team already works — the same approvals, the same naming, the same exceptions — without forcing everyone to bend to somebody else's roadmap.",
+            "Most businesses do not need another off-the-shelf product with a subscription attached. They need a system that matches the way their team already works: the same approvals, the same naming and the same exceptions, without forcing everyone to bend to somebody else's roadmap.",
             "Re-EL designs and builds that system end to end: the data model, the business logic, the interface and the deployment. You own the result.",
         ],
         includes=[
@@ -208,7 +208,7 @@ SERVICES = [
             ("Customer-facing platforms", "Portals, self-service areas and account experiences with authentication and roles."),
             ("Data & reporting", "Structured storage, audit trails and reporting views that answer real questions."),
         ],
-        related_note="Scope, complexity and requirements drive the estimate — applications start at R5,000.",
+        related_note="Scope, complexity and requirements drive the estimate. Applications start at R5,000.",
     ),
     dict(
         slug="web-development", name="Web Development",
@@ -216,7 +216,7 @@ SERVICES = [
         desc="Corporate websites, landing pages and web apps engineered for performance, accessibility and conversion by Re-EL.",
         lead="Corporate websites, landing pages and web apps engineered for performance and conversion.",
         intro=[
-            "A website is usually the first thing a buyer checks before they contact you, and the slowest, least maintained thing in the business. We build sites that load quickly, read clearly and hold up — the technical foundations are the same ones we use for applications.",
+            "A website is usually the first thing a buyer checks before they contact you, and the slowest, least maintained thing in the business. We build sites that load quickly, read clearly and hold up. The technical foundations are the same ones we use for applications.",
             "Every build ships with semantic markup, real accessibility affordances, self-hosted assets and structured data, so the page works for people and for search engines.",
         ],
         includes=[
@@ -230,11 +230,11 @@ SERVICES = [
     dict(
         slug="automation", name="Automation",
         title="Workflow Automation Services South Africa | Re-EL",
-        desc="Remove repetitive manual work with workflow automation connected directly to your systems — built and maintained by Re-EL.",
+        desc="Remove repetitive manual work with workflow automation connected directly to your systems. Built and maintained by Re-EL.",
         lead="Remove repetitive manual work with workflow automation connected directly to your systems.",
         intro=[
             "If a person is copying data between two tools, re-typing an email that follows the same template every week, or chasing an approval that lives in someone's inbox, that is a machine doing a human's job badly.",
-            "We map the workflow first, then automate the parts that add no judgement. Where a human decision belongs, it stays with a human — the system just stops making them do the typing.",
+            "We map the workflow first, then automate the parts that add no judgement. Where a human decision belongs, it stays with a human. The system just stops making them do the typing.",
         ],
         includes=[
             ("Process automation", "Scheduled and event-driven jobs that move data, generate documents and trigger hand-offs."),
@@ -247,8 +247,8 @@ SERVICES = [
     dict(
         slug="api-integration", name="API & Integration",
         title="API & System Integration Services | Re-EL",
-        desc="Connect payments, CRMs, databases and third-party services to the systems you run — integration work by Re-EL.",
-        lead="Connect the tools you already use — payments, CRMs, databases and third-party services.",
+        desc="Connect payments, CRMs, databases and third-party services to the systems you run. Integration work by Re-EL.",
+        lead="Connect the tools you already use: payments, CRMs, databases and third-party services.",
         intro=[
             "Businesses rarely suffer from having too few tools. They suffer from the gap between them: the sale is in one system, the invoice in another, and the truth lives in somebody's memory.",
             "We close that gap. Re-EL builds the integrations, the webhooks and the glue code, with retries, logging and failure handling so that a broken third-party call does not quietly lose your data.",
@@ -259,15 +259,15 @@ SERVICES = [
             ("Database integration", "Reporting and operational access to the data already sitting in your systems."),
             ("Third-party APIs", "Shipping, accounting, communications and any service with a documented API."),
         ],
-        related_note="Integration work is quoted per connection — applications start at R5,000.",
+        related_note="Integration work is quoted per connection. Applications start at R5,000.",
     ),
     dict(
         slug="tech-support", name="Tech Support",
         title="Website & Software Maintenance South Africa | Re-EL",
-        desc="Ongoing maintenance, bug fixing and optimisation for the software and websites you already run — support from Re-EL.",
-        lead="Ongoing maintenance, bug fixing and optimisation — technology does not stop at deployment.",
+        desc="Ongoing maintenance, bug fixing and optimisation for the software and websites you already run. Support from Re-EL.",
+        lead="Ongoing maintenance, bug fixing and optimisation. Technology does not stop at deployment.",
         intro=[
-            "Deployment is not the end of a project; it is the point at which the system starts taking real load from real users. Things drift — dependencies age, browsers change, content goes stale, and small bugs surface once a hundred people are using the thing.",
+            "Deployment is not the end of a project; it is the point at which the system starts taking real load from real users. Things drift. Dependencies age, browsers change, content goes stale, and small bugs surface once a hundred people are using the thing.",
             "Our support engagement keeps the system healthy: monitoring, fixes, updates and incremental improvements on a predictable monthly basis.",
         ],
         includes=[
@@ -281,11 +281,11 @@ SERVICES = [
     dict(
         slug="ui-ux-design", name="UI / UX Design",
         title="UI & UX Design Services South Africa | Re-EL",
-        desc="Interfaces designed around real users — clear, fast and trustworthy UI and UX design from Re-EL.",
+        desc="Interfaces designed around real users: clear, fast and trustworthy UI and UX design from Re-EL.",
         lead="Interfaces designed around real users, built to feel fast, clear and trustworthy.",
         intro=[
             "Design here is not decoration applied after the fact. Interface decisions decide whether a form gets completed, whether an operator finds the right record, and whether anyone trusts the numbers on the dashboard.",
-            "We design in the browser as well as on the canvas, so what is approved is what ships — including the empty states, the error states and the keyboard behaviour nobody screenshots.",
+            "We design in the browser as well as on the canvas, so what is approved is what ships, including the empty states, the error states and the keyboard behaviour nobody screenshots.",
         ],
         includes=[
             ("Interface design", "Component libraries, layout systems and visual language built from your brand, not a theme."),
@@ -293,23 +293,23 @@ SERVICES = [
             ("Prototyping", "Clickable, testable prototypes used to settle arguments before engineering starts."),
             ("Design systems", "Documented, reusable components so the tenth screen is consistent with the first."),
         ],
-        related_note="Design is scoped together with the build — quote on request.",
+        related_note="Design is scoped together with the build. Quote on request.",
     ),
     dict(
         slug="business-email", name="Business Email",
         title="Professional Business Email South Africa | Re-EL Mailer",
-        desc="Professional email on your domain with Re-EL Mailer — setup, hosting and support.",
-        lead="Professional email on your domain — setup and support by Re-EL.",
+        desc="Professional email on your domain with Re-EL Mailer. Setup, hosting and support.",
+        lead="Professional email on your domain. Setup and support by Re-EL.",
         intro=[
             "Clients trust a business that answers from its own domain. Re-EL Mailer puts you on email you own.",
             "Live at mailer.re-el.co.za. We set up mailboxes, migrate old mail, and support you after.",
         ],
         includes=[
-            ("Domain email", "you@yourcompany.co.za — your domain, your brand."),
+            ("Domain email", "you@yourcompany.co.za. Your domain, your brand."),
             ("Setup & migration", "Mailboxes created, old mail moved, devices configured."),
             ("Ongoing support", "Account help when you need it."),
         ],
-        related_note="Business email is quoted per mailbox — talk to us.",
+        related_note="Business email is quoted per mailbox. Talk to us.",
     ),
     dict(
         slug="company-profiles", name="Company Profiles",
@@ -334,7 +334,7 @@ SERVICES = [
         lead="Logos and graphics that make your business easy to trust.",
         intro=[
             "Before clients read a word, they judge the logo and the look. We make that judgement easy.",
-            "Logos, flyers, signage and full visual identity — designed and delivered by Re-EL.",
+            "Logos, flyers, signage and full visual identity. Designed and delivered by Re-EL.",
         ],
         includes=[
             ("Logo design", "Primary logo plus variants for print and digital."),
@@ -348,14 +348,14 @@ SERVICES = [
 WORK = [
     dict(
         slug="clock-kit", name="Clock-Kit", marker="work-clockkit-poster.jpg",
-        title="Clock-Kit — Workforce Management Platform Case Study | Re-EL",
+        title="Clock-Kit: Workforce Management Platform Case Study | Re-EL",
         desc="Clock-Kit is a workforce attendance and clocking platform built by Re-EL to simplify shift tracking and reporting for teams.",
         cat="Workforce Management Platform",
         summary="Location-aware clocking, offline-safe sync, leave & shifts, signed timesheets.",
         stack=["JavaScript", "React", "Node.js", "MongoDB"],
         live="https://www.clock-kit.rf.gd/",
         overview=[
-            "Attendance data is only useful if it is complete, unambiguous and easy to report on. Clock-Kit exists to replace the informal systems — paper registers, group chats and spreadsheets — that quietly lose hours every pay cycle.",
+            "Attendance data is only useful if it is complete, unambiguous and easy to report on. Clock-Kit exists to replace the informal systems that quietly lose hours every pay cycle: paper registers, group chats and spreadsheets.",
             "The platform gives teams a clear record of who clocked in, who did not, and what happened on each shift, then turns that record into reporting that a manager can act on without exporting anything by hand.",
         ],
         built=[
@@ -367,7 +367,7 @@ WORK = [
     ),
     dict(
         slug="re-v", name="Re-V", marker="work-rev-poster.jpg",
-        title="Re-V — CV & Career Technology Platform Case Study | Re-EL",
+        title="Re-V: CV and Career Technology Platform Case Study | Re-EL",
         desc="Re-V is a CV generation and career technology platform built by Re-EL to help job seekers build professional, structured CVs.",
         cat="CV & Career Technology Platform",
         summary="A CV generation and career technology platform helping job seekers build professional, structured CVs.",
@@ -386,26 +386,26 @@ WORK = [
     ),
     dict(
         slug="chatre", name="Chatre", marker="work-chatre-poster.jpg",
-        title="Chatre — AI Productivity Platform Case Study | Re-EL",
-        desc="Chatre is an AI-powered development and productivity platform built by Re-EL to speed up technical workflows.",
-        cat="AI Productivity Platform",
-        summary="An AI-powered development and productivity platform designed to speed up technical workflows.",
-        stack=["AI", "APIs", "Automation"],
+        title="Chatre: Developer Productivity Platform Case Study | Re-EL",
+        desc="Chatre turns repetitive technical work into a simple workflow: draft, refactor and document output, then move results into the tools you already use.",
+        cat="Developer Productivity Platform",
+        summary="Draft, refactor and document technical work, then move results straight into your workflow.",
+        stack=["Automation", "APIs", "Workflow"],
         live="",
         overview=[
             "Technical teams lose time to the same shapes of work repeatedly: summarising, drafting, transforming output from one tool into input for another, and re-deriving things that could be generated.",
-            "Chatre puts models behind those steps as a product surface, with the plumbing — API keys, rate limits, retries, output handling — solved once rather than in every project.",
+            "Chatre puts those steps behind one product surface. API keys, rate limits, retries and output handling are solved once instead of in every project.",
         ],
         built=[
-            "A conversational product surface for prompting, refining and reusing technical output.",
-            "API integration layer that manages model access, throttling and failure handling in one place.",
+            "A single workspace for drafting, refining and reusing technical output.",
+            "API integration layer that manages service access, throttling and failure handling in one place.",
             "Automation hooks that move results out of the chat and into the workflow they belong to.",
             "Structured output handling so responses can be used as input downstream instead of copy-pasted.",
         ],
     ),
     dict(
         slug="webstudio", name="Re-EL WebStudio", marker="work-webstudio-poster.jpg",
-        title="Re-EL WebStudio — Website Creation Platform Case Study | Re-EL",
+        title="Re-EL WebStudio: Website Creation Platform Case Study | Re-EL",
         desc="Re-EL WebStudio is an internal platform by Re-EL for designing and shipping client websites faster, without losing quality.",
         cat="Website Creation Platform",
         summary="An internal platform for designing and shipping client websites faster, without losing quality.",
@@ -413,7 +413,7 @@ WORK = [
         live="",
         overview=[
             "Every client site starts from the same unglamorous foundation: navigation, headings, metadata, performance budgets, accessibility, deployment. Re-EL WebStudio is where that foundation lives so each project starts from it rather than rebuilding it.",
-            "It is our own tooling — the platform behind how we deliver client work faster without cutting the checks that make the work good.",
+            "It is our own tooling, the platform behind how we deliver client work faster without cutting the checks that make the work good.",
         ],
         built=[
             "A reusable component and design-system layer so new sites inherit a consistent visual language.",
@@ -428,7 +428,7 @@ POSTS = [
     dict(
         slug="website-cost-south-africa",
         title="How much does a website cost in South Africa?",
-        desc="A clear, grounded breakdown of what Re-EL projects actually cost — websites from R2,500, applications from R5,000, automation from R1,500 and support from R2,500/month.",
+        desc="A clear, grounded breakdown of what Re-EL projects actually cost: websites from R2,500, applications from R5,000, automation from R1,500 and support from R2,500/month.",
         date="2026-10-07",
         date_display="7 October 2026",
         reading="5 min read",
@@ -436,10 +436,10 @@ POSTS = [
 <h2>The short answer</h2>
 <p>Re-EL publishes starting prices because guessing is disrespectful to everyone involved:</p>
 <ul>
-  <li><strong>Websites — from R2,500.</strong> Corporate sites, landing pages and web apps engineered for performance and conversion.</li>
-  <li><strong>Applications — from R5,000.</strong> Custom platforms, business systems and internal tools built around how your company actually works.</li>
-  <li><strong>Automation — from R1,500.</strong> Workflow automation that removes repetitive manual work and connects directly to your systems.</li>
-  <li><strong>Support — from R2,500/mo.</strong> Ongoing maintenance, bug fixing and optimisation after launch.</li>
+  <li><strong>Websites: from R2,500.</strong> Corporate sites, landing pages and web apps engineered for performance and conversion.</li>
+  <li><strong>Applications: from R5,000.</strong> Custom platforms, business systems and internal tools built around how your company actually works.</li>
+  <li><strong>Automation: from R1,500.</strong> Workflow automation that removes repetitive manual work and connects directly to your systems.</li>
+  <li><strong>Support: from R2,500/mo.</strong> Ongoing maintenance, bug fixing and optimisation after launch.</li>
 </ul>
 <p>Those are floors, not fixed menu prices. Every project is different, so every quote is built from scope, complexity and requirements rather than a generic one-size-fits-all package.</p>
 
@@ -455,7 +455,7 @@ POSTS = [
 <h2>What is not optional</h2>
 <p>Some things are part of how Re-EL builds, not line items you have to argue for:</p>
 <ul>
-  <li>Self-hosted fonts and assets — no third-party requests slowing the page down or leaking your visitors' data.</li>
+  <li>Self-hosted fonts and assets, with no third-party requests slowing the page down or leaking your visitors' data.</li>
   <li>Semantic heading structure, alt text and keyboard-visible focus states.</li>
   <li>Core Web Vitals work: lazy media, sized image slots and minimal layout shift.</li>
   <li>Metadata, canonical URLs and structured data so search engines understand the page.</li>
@@ -465,7 +465,7 @@ POSTS = [
 <p>Send the enquiry form with as much of the following as you already know:</p>
 <ul>
   <li>What problem the thing solves, in one sentence.</li>
-  <li>Who uses it — customers, staff, or both.</li>
+  <li>Who uses it: customers, staff, or both.</li>
   <li>What it has to connect to.</li>
   <li>What happens today instead.</li>
   <li>When you need it by, if that date is real.</li>
@@ -512,7 +512,7 @@ def build_service(s, all_services):
       </div>
       <p data-reveal><strong>{esc(s['related_note'])}</strong> <a href="/#pricing">See the full price list</a>, or <a href="/#contact">send an enquiry</a> for a scoped quote.</p>
       <h2 data-reveal>How Re-EL works</h2>
-      <p data-reveal>Discovery first, then design, then build, then deploy — the same <a href="/#process">four-step process</a> runs on every engagement, with a dated schedule issued alongside the quote so you know what happens when.</p>
+      <p data-reveal>Discovery first, then design, then build, then deploy. The same <a href="/#process">four-step process</a> runs on every engagement, with a dated schedule issued alongside the quote so you know what happens when.</p>
     </div>
   </section>
 
@@ -655,8 +655,8 @@ def build_work_index():
         {"@type": "CollectionPage", "@id": f"{SITE}{path}#collection",
          "name": "Re-EL work", "isPartOf": {"@id": SITE + "/#website"}},
     ]
-    return page(path, "Work — Re-EL case studies",
-                "Four Re-EL builds: Clock-Kit, Re-V, Chatre and Re-EL WebStudio — real products and real systems.",
+    return page(path, "Work | Re-EL case studies",
+                "Four Re-EL builds: Clock-Kit, Re-V, Chatre and Re-EL WebStudio. Real products and real systems.",
                 body, ld)
 
 
@@ -672,7 +672,7 @@ def build_services_index():
   <header class="page-hero container">
     <p class="eyebrow" data-reveal>CAPABILITIES</p>
     <h1 data-reveal>Services</h1>
-    <p class="lead" data-reveal>A full technology engine, not a freelance gig — six capabilities that cover strategy, design, build and the years afterwards.</p>
+    <p class="lead" data-reveal>A full technology engine, not a freelance gig. Six capabilities that cover strategy, design, build and the years afterwards.</p>
   </header>
 
   <section class="section section-dark">
@@ -701,7 +701,7 @@ def build_services_index():
                               "url": SITE + f"/services/{s['slug']}/"}
                              for i, s in enumerate(SERVICES, 1)]},
     ]
-    return page(path, "Services — Re-EL",
+    return page(path, "Services | Re-EL",
                 "Software development, web development, automation, API integration, tech support and UI/UX design from Re-EL.",
                 body, ld)
 
@@ -726,7 +726,7 @@ def build_insights_index():
   <header class="page-hero container">
     <p class="eyebrow" data-reveal>INSIGHTS</p>
     <h1 data-reveal>Notes on building technology</h1>
-    <p class="lead" data-reveal>Practical writing on scope, cost and delivery from the Re-EL team — no fluff, no inflated claims.</p>
+    <p class="lead" data-reveal>Practical writing on scope, cost and delivery from the Re-EL team. No fluff, no inflated claims.</p>
   </header>
 
   <section class="section section-dark">
@@ -754,7 +754,7 @@ def build_insights_index():
         {"@type": "Blog", "@id": f"{SITE}{path}#blog", "name": "Re-EL Insights",
          "publisher": {"@id": SITE + "/#organization"}},
     ]
-    return page(path, "Insights — Re-EL",
+    return page(path, "Insights | Re-EL",
                 "Writing from Re-EL on website cost, scope, delivery and building technology in South Africa.",
                 body, ld, og_type="website")
 
@@ -827,7 +827,7 @@ def build_thank_you():
 </main>"""
     ld = [{"@type": "WebPage", "@id": SITE + path, "name": "Thank you",
            "isPartOf": {"@id": SITE + "/#website"}}]
-    return page(path, "Thank you — Re-EL",
+    return page(path, "Thank you | Re-EL",
                 "Your enquiry has been sent to Re-EL. We will reply to the address you provided, or you can reach us immediately on WhatsApp or by email.", body, ld)
 
 
@@ -848,7 +848,7 @@ def build_404():
   </section>
 </main>"""
     ld = [{"@type": "WebPage", "@id": SITE + path, "name": "Page not found"}]
-    doc = page(path, "Page not found — Re-EL",
+    doc = page(path, "Page not found | Re-EL",
                "The page you were looking for does not exist on re-el.co.za. Head back to the homepage, or browse Re-EL services, work and insights.", body, ld)
     # rewrite robots for the error page
     t = doc.read_text(encoding="utf-8")
@@ -860,13 +860,13 @@ def build_404():
 
 
 # --------------------------------------------------------------------------
-# Products (V2 — Better World)
+# Products (V2, Better World)
 # --------------------------------------------------------------------------
 PRODUCTS = [
     dict(
         slug="clock-kit", name="Clock-Kit",
         cat="Transforming workforce management",
-        title="Clock-Kit — Workforce Management Platform | Re-EL",
+        title="Clock-Kit: Workforce Management Platform | Re-EL",
         desc="Clock-Kit is a Re-EL workforce attendance and clocking platform. Employers onboard teams; employees clock in/out and managers get trusted reporting.",
         summary="Location-aware clocking, offline-safe sync, leave & shifts, signed timesheets.",
         stack=["JavaScript","React","Node.js","MongoDB"],
@@ -885,8 +885,8 @@ PRODUCTS = [
     dict(
         slug="laundromaster", name="LaundroMaster",
         cat="Connecting businesses with opportunities",
-        title="LaundroMaster — Laundry Platform for Tenants & Customers | Re-EL",
-        desc="LaundroMaster connects laundry businesses as tenants with customers who book and pay. Re-EL — a better tomorrow, naturally.",
+        title="LaundroMaster: Laundry Platform for Tenants and Customers | Re-EL",
+        desc="LaundroMaster connects laundry businesses as tenants with customers who book and pay. Re-EL. A better tomorrow, naturally.",
         summary="Find nearby laundromats, compare prices, book pickup, pay securely, track stages.",
         stack=["React","Node.js","Payments","Marketplace"],
         audiences=["For Tenants / Laundries","For Customers"],
@@ -904,8 +904,8 @@ PRODUCTS = [
     dict(
         slug="re-el-ecd", name="Re-EL ECD",
         cat="Empowering early childhood development",
-        title="Re-EL ECD — Early Childhood Development Platform | Re-EL",
-        desc="Re-EL ECD helps ECD centres, educators and parents with enrolment, records and communication — empowering early childhood development.",
+        title="Re-EL ECD: Early Childhood Development Platform | Re-EL",
+        desc="Re-EL ECD helps ECD centres, educators and parents with enrolment, records and communication, empowering early childhood development.",
         summary="Enrolment, learners, curriculum, assessments, attendance, finance, safety, parents.",
         stack=["React","Node.js","Records","Communication"],
         audiences=["For Centres","For Educators","For Parents"],
@@ -923,9 +923,9 @@ PRODUCTS = [
     dict(
         slug="mailer", name="Re-EL Mailer",
         cat="Professional business email",
-        title="Re-EL Mailer — Professional Business Email | Re-EL",
+        title="Re-EL Mailer: Professional Business Email | Re-EL",
         desc="Re-EL Mailer: professional business email on your domain, set up and supported by Re-EL. Live at mailer.re-el.co.za.",
-        summary="Professional email on your domain — setup, hosting and support.",
+        summary="Professional email on your domain. Setup, hosting and support.",
         stack=["Business Email","Domain Hosting","Support"],
         audiences=["For Businesses"],
         tenant_cta="I want professional business email for my company.",
@@ -947,7 +947,7 @@ def build_product(pr, all_products):
     tags = "".join(f"<span>{esc(t)}</span>" for t in pr["stack"])
     tenant_li = "\n".join(f"        <li>{esc(b)}</li>" for b in pr["tenant_benefits"])
     user_li = "\n".join(f"        <li>{esc(b)}</li>" for b in pr["user_benefits"])
-    steps = "\n".join(f"        <div class=\"step3\" data-reveal><span class=\"s-num\">0{i+1}</span><h3>{esc(s.split(' — ')[0].split(' (')[0])}</h3><p>{esc(s)}</p></div>" for i, s in enumerate(pr["steps"]))
+    steps = "\n".join(f"        <div class=\"step3\" data-reveal><span class=\"s-num\">0{i+1}</span><h3>{esc(s.split(' (')[0])}</h3><p>{esc(s)}</p></div>" for i, s in enumerate(pr["steps"]))
     others = [(o["name"], o["summary"], f"/products/{o['slug']}/") for o in all_products if o["slug"] != pr["slug"]]
     live_link = f'<a href="{pr["live"]}" target="_blank" rel="noopener" class="btn btn-primary btn-small" data-hover>Visit live product</a>' if pr["live"] else ""
     body = f"""<main id="main">
@@ -1017,7 +1017,7 @@ def build_products_index():
   <header class="page-hero container">
     <p class="eyebrow" data-reveal>OUR PRODUCTS</p>
     <h1 data-reveal>Products</h1>
-    <p class="lead" data-reveal>Imagine a better world. Now imagine what we can build — Clock-Kit, LaundroMaster and Re-EL ECD. Every product is a step towards something better.</p>
+    <p class="lead" data-reveal>Imagine a better world. Now imagine what we can build: Clock-Kit, LaundroMaster and Re-EL ECD. Every product is a step towards something better.</p>
   </header>
   <section class="section section-dark">
     <div class="container">
@@ -1041,7 +1041,7 @@ def build_products_index():
         breadcrumb_ld(path, trail),
         {"@type": "CollectionPage", "@id": f"{SITE}{path}#collection", "name": "Re-EL products", "isPartOf": {"@id": SITE + "/#website"}},
     ]
-    return page(path, "Products — Clock-Kit, LaundroMaster, Re-EL ECD | Re-EL", "Re-EL products: Clock-Kit workforce management, LaundroMaster laundry marketplace, and Re-EL ECD early childhood development.", body, ld)
+    return page(path, "Products: Clock-Kit, LaundroMaster, Re-EL ECD | Re-EL", "Re-EL products: Clock-Kit workforce management, LaundroMaster laundry marketplace, and Re-EL ECD early childhood development.", body, ld)
 
 def build_results():
     path = "/results/"
@@ -1051,7 +1051,7 @@ def build_results():
   <header class="page-hero container">
     <p class="eyebrow" data-reveal>QUALITY RESULTS</p>
     <h1 data-reveal>Results</h1>
-    <p class="lead" data-reveal>We don't just build technology. We build possibilities — then we prove they work. Quality measured in outcomes, not adjectives.</p>
+    <p class="lead" data-reveal>We don't just build technology. We build possibilities, then we prove they work. Quality measured in outcomes, not adjectives.</p>
   </header>
   <section class="section section-dark">
     <div class="container">
@@ -1064,7 +1064,7 @@ def build_results():
       <div class="results-grid">
         <article class="result-card" data-reveal><div class="r-metric">Clock-Kit</div><h3>Attendance you can trust</h3><p>Structured clock-in/out, period reporting, payroll from a complete record.</p></article>
         <article class="result-card" data-reveal><div class="r-metric">LaundroMaster</div><h3>Tenants + customers</h3><p>Laundry tenants onboarded, customers booking and paying in one flow.</p></article>
-        <article class="result-card" data-reveal><div class="r-metric">Re-EL ECD</div><h3>Centres that thrive</h3><p>Enrolment, records and parent communication — less admin, more development.</p></article>
+        <article class="result-card" data-reveal><div class="r-metric">Re-EL ECD</div><h3>Centres that thrive</h3><p>Enrolment, records and parent communication. Less admin, more development.</p></article>
         <article class="result-card" data-reveal><div class="r-metric">Standard</div><h3>Tested, accessible, supported</h3><p>Quality process from discovery to continuous improvement.</p></article>
       </div>
       <div class="before-after" data-reveal>

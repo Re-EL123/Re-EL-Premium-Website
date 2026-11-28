@@ -1,4 +1,4 @@
-/* Re-EL — Main interaction & animation controller */
+/* Re-EL : Main interaction & animation controller */
 document.addEventListener('DOMContentLoaded', () => {
   const $  = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const spyTargets = navLinks
     .map(a => {
       const href = a.getAttribute('href') || '';
-      // On a subpage the nav points at '/#section' — a real navigation, not an
+      // On a subpage the nav points at '/#section' : a real navigation, not an
       // in-page anchor, so there is nothing here to spy on.
       return { link:a, section: href.charAt(0) === '#' ? $(href) : null };
     })
@@ -204,7 +204,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const ring = $('#cursorRing');
     const dot  = $('#cursorDot');
 
-    // Centre via GSAP, not CSS translate — GSAP owns the transform here.
+    // Centre via GSAP, not CSS translate : GSAP owns the transform here.
     gsap.set([ring, dot], { xPercent:-50, yPercent:-50 });
 
     const ringX = gsap.quickTo(ring, 'x', { duration:0.5, ease:'power3' });
@@ -293,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const words = ['we can build','we can scale','we can support','we can grow','we can transform'];
 
     /* The words differ in width, and the line is centre-aligned, so swapping
-       them nudges the full stop sideways — a layout shift on every tick.
+       them nudges the full stop sideways : a layout shift on every tick.
        Reserve the widest width once, right-aligned, so the word and the full
        stop never move. */
     try{
@@ -458,7 +458,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', async e => {
       e.preventDefault();
 
-      // Honeypot — silently drop anything that filled the hidden field.
+      // Honeypot : silently drop anything that filled the hidden field.
       if(form.elements.company_website && form.elements.company_website.value) return;
 
       const required = fields.filter(f => f.required);
@@ -472,7 +472,7 @@ document.addEventListener('DOMContentLoaded', () => {
       required.forEach(f => setFieldError(f, ''));
 
       const data = Object.fromEntries(new FormData(form).entries());
-      data._subject = `New Enquiry — ${data.service} (${data.name})`;
+      data._subject = `New Enquiry: ${data.service} (${data.name})`;
 
       if(submitBtn){ submitBtn.disabled = true; submitBtn.classList.add('is-busy'); }
       setMessage('Sending your enquiry…', 'pending');
@@ -487,12 +487,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if(res.ok && String(out.success) === 'true'){
           form.reset();
-          setMessage(`Thank you — your enquiry is on its way. We will reply to ${data.email} shortly.`, 'success');
+          setMessage(`Thank you. Your enquiry is on its way. We will reply to ${data.email} shortly.`, 'success');
         }else{
           // Still awaiting activation, captcha required, or rejected. Keep every
           // value the visitor typed and offer a direct route instead of losing it.
           const why = out.message || 'We could not send that automatically.';
-          setMessage(`${why} Your details are saved above — email info@re-el.co.za and we will pick it up.`, 'error');
+          setMessage(`${why} Your details are saved above. Email info@re-el.co.za and we will pick it up.`, 'error');
         }
       }catch(err){
         setMessage('That did not send, but your details are still here. Email info@re-el.co.za and we will pick it up.', 'error');
@@ -558,7 +558,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 
-/* V2 additions — appended: counters, scarab CTA, contextual WhatsApp */
+/* V2 additions : appended: counters, scarab CTA, contextual WhatsApp */
 document.addEventListener('DOMContentLoaded', () => {
   const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
   const HAS_GSAP = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
@@ -610,7 +610,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ============================================================
-   MOTION GRAPHICS (V3.9) — tilt, parallax, magnetic (desktop)
+   MOTION GRAPHICS (V3.9) : tilt, parallax, magnetic (desktop)
    ============================================================ */
 document.addEventListener('DOMContentLoaded', () => {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -677,7 +677,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ============================================================
-   ORBIT DECK — centre + leaning sides, drag/dots/auto (V3.14)
+   ORBIT DECK : centre + leaning sides, drag/dots/auto (V3.14)
    ============================================================ */
 document.addEventListener('DOMContentLoaded', () => {
   const deck = document.querySelector('#orbitDeck');
@@ -727,7 +727,7 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('resize', render);
 });
 
-/* SCROLL RESTORE FIX — always start at top on refresh (unless deep-linked) */
+/* SCROLL RESTORE FIX : always start at top on refresh (unless deep-linked) */
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.addEventListener('load', () => {
   if (!location.hash) window.scrollTo(0, 0);

@@ -1,4 +1,4 @@
-/* Re-EL Hero Scene — particles + stylised emblem/orbital system
+/* Re-EL Hero Scene : particles + stylised emblem/orbital system
    ------------------------------------------------------------------
    three.js is 670KB, ~85% of all vendor JavaScript on this site, and it is
    decoration. So the renderer is not in the document at all: this file waits
@@ -93,7 +93,7 @@
       }));
       scene.add(particles);
 
-      // emblem core (procedural — no external model required)
+      // emblem core (procedural : no external model required)
       emblem = new THREE.Group();
 
       const bodyMat = new THREE.MeshBasicMaterial({

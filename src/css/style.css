@@ -1316,3 +1316,77 @@ input,select,textarea{font-family:inherit;}
 @media(prefers-reduced-motion: reduce){
   .poster-track{animation:none;transform:none;}
 }
+
+/* ============================================================
+   RESPONSIVE FINAL LAYER (V4)
+   These rules come last so they win over older declarations.
+   ============================================================ */
+/* Mobile nav (cascade fix: container query was overridden by later base rule) */
+@media(max-width:900px){
+  .nav-inner .nav-links{display:none !important;}
+  .nav-inner .menu-btn{display:block !important;}
+  .nav-inner .nav-cta{display:none;}
+}
+@media(min-width:901px){
+  .nav-inner .nav-links{display:flex !important;}
+  .nav-inner .menu-btn{display:none !important;}
+}
+
+/* Fluid typography and spacing */
+html{-webkit-text-size-adjust:100%;}
+body{overflow-x:hidden;}
+h1{font-size:clamp(2rem,7vw,3.6rem);}
+h2,.section-title{font-size:clamp(1.6rem,4.6vw,2.8rem);}
+.container{width:100%;max-width:1200px;padding-inline:clamp(16px,4vw,24px);}
+.section,.corp-services,.corp-projects,.corp-about,.corp-testimonials,.corp-blog,.corp-partners,.team-strip{padding-block:clamp(64px,10vw,120px);}
+
+/* One-column stacks */
+@media(max-width:1024px){
+  .corp-hero-grid,.corp-about-grid,.pricing-grid,.contact-grid{display:grid;grid-template-columns:1fr;gap:32px;}
+  .corp-visual{max-width:560px;width:100%;margin-inline:auto;}
+  .cv-grid{grid-template-columns:repeat(2,1fr);}
+  .partner-row,.team-row{justify-content:flex-start;flex-wrap:wrap;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);gap:28px;}
+}
+@media(max-width:640px){
+  .cv-grid{grid-template-columns:1fr 1fr;gap:10px;}
+  .cv{padding:14px;}
+  .hero-photo{aspect-ratio:4/3;}
+  .stats-row,.testi-grid,.blog-grid,.faq-grid,.card-grid,.better-grid,.results-grid,.quality-checks{grid-template-columns:1fr;}
+  .price-list li{padding:14px 16px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-giant{font-size:clamp(3rem,17vw,6rem);}
+  .footer-bottom{flex-direction:column;gap:10px;text-align:center;}
+  .contact-form .form-row{grid-template-columns:1fr;}
+  .btn,.btn-quote{padding:12px 20px;min-height:44px;}
+  .corp-actions,.hero-cta{flex-direction:column;align-items:stretch;}
+  .corp-actions .btn,.hero-cta .btn{justify-content:center;text-align:center;}
+  .orbit-viewport{height:420px;}
+  .orbit-card{width:min(280px,78vw);margin-left:calc(min(280px,78vw) / -2);}
+  .float-badge{display:none;}
+}
+@media(min-width:641px) and (max-width:1024px){
+  .testi-grid,.blog-grid,.faq-grid,.card-grid,.better-grid,.results-grid,.quality-checks{grid-template-columns:repeat(2,1fr);}
+  .stats-row{grid-template-columns:repeat(2,1fr);}
+}
+
+/* Touch devices: larger tap targets, no hover-only interactions */
+@media(hover:none){
+  .btn,.btn-quote,.carousel-btn{min-height:46px;}
+  .svc:hover,.proj:hover,.orbit-card:hover{transform:none;}
+}
+@media(max-width:640px){
+  .word-cycle{min-width:0 !important;white-space:normal !important;max-width:100%;}
+  .hero-title .line{padding-bottom:0;}
+}
+@media(max-width:640px){
+  .corp-hero-grid,.corp-about-grid,.pricing-grid,.contact-grid{grid-template-columns:minmax(0,1fr) !important;}
+  .hero-content,.corp-visual,.cv-grid,.cv{min-width:0;}
+  h1,h2,h3,p{overflow-wrap:break-word;}
+}
+@media(max-width:640px),(max-height:600px){
+  .mobile-menu{justify-content:flex-start;align-items:stretch;overflow-y:auto;padding:96px 24px 40px;}
+  .mobile-menu nav{gap:12px;}
+  .mobile-menu nav a{font-size:1.6rem;}
+  .mobile-menu-footer{margin-top:24px;}
+}

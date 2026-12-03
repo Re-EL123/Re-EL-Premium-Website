@@ -269,12 +269,14 @@ SERVICES = [
     ),
     dict(
         slug="web-development", name="Web Development",
-        title="Website & Web App Development South Africa | Re-EL",
+        h1="Web Development Company in South Africa",
+        title="Web Development Company in South Africa | Re-EL",
         desc="Corporate websites, landing pages and web apps engineered for performance, accessibility and conversion by Re-EL.",
         lead="Corporate websites, landing pages and web apps engineered for performance and conversion.",
         intro=[
             "A website is usually the first thing a buyer checks before they contact you, and the slowest, least maintained thing in the business. We build sites that load quickly, read clearly and hold up. The technical foundations are the same ones we use for applications.",
             "Every build ships with semantic markup, real accessibility affordances, self-hosted assets and structured data, so the page works for people and for search engines.",
+            "That is what a web development company in South Africa should deliver: a fast, accessible site that is supported after launch, not a template that ages the moment it ships.",
         ],
         includes=[
             ("Corporate websites", "Multi-section marketing sites with a CMS-ready structure and consistent design system."),
@@ -337,12 +339,14 @@ SERVICES = [
     ),
     dict(
         slug="ui-ux-design", name="UI / UX Design",
-        title="UI & UX Design Services South Africa | Re-EL",
+        h1="UI/UX Design Services in South Africa",
+        title="UI/UX Design Services South Africa | Re-EL",
         desc="Interfaces designed around real users: clear, fast and trustworthy UI and UX design from Re-EL.",
         lead="Interfaces designed around real users, built to feel fast, clear and trustworthy.",
         intro=[
             "Design here is not decoration applied after the fact. Interface decisions decide whether a form gets completed, whether an operator finds the right record, and whether anyone trusts the numbers on the dashboard.",
             "We design in the browser as well as on the canvas, so what is approved is what ships, including the empty states, the error states and the keyboard behaviour nobody screenshots.",
+            "Our UI/UX design services cover interface design, user flows and prototyping for South African businesses that need a product people can actually use.",
         ],
         includes=[
             ("Interface design", "Component libraries, layout systems and visual language built from your brand, not a theme."),
@@ -508,6 +512,9 @@ POSTS = [
 </ul>
 <p>Those are floors, not fixed menu prices. Every project is different, so every quote is built from scope, complexity and requirements rather than a generic one-size-fits-all package.</p>
 
+<h2>Website prices in South Africa</h2>
+<p>Website cost in South Africa depends on scope, integrations and how ready your content is. As a guide, a corporate website starts at R2,500 and a web application at R5,000, while automation starts at R1,500 and ongoing support at R2,500 per month. See our <a href="/services/web-development/">web development services</a> and <a href="/services/software-development/">custom software development</a> pages for what is included at each level.</p>
+
 <h2>What actually moves the number</h2>
 <p>Three things, in rough order of impact.</p>
 <h3>1. Scope</h3>
@@ -564,7 +571,7 @@ def build_service(s, all_services):
 {crumbs(trail)}
   <header class="page-hero container">
     <p class="eyebrow" data-reveal><span class="page-icon">{icons}</span> SERVICE</p>
-    <h1 data-reveal>{esc(s['name'])}</h1>
+    <h1 data-reveal>{esc(s.get('h1', s['name']))}</h1>
     <p class="lead" data-reveal>{esc(s['lead'])}</p>
     <div class="hero-tags" data-reveal><span>Strategy</span><span>Design</span><span>Build</span><span>Support</span></div>
   </header>

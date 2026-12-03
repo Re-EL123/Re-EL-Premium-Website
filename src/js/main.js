@@ -3,6 +3,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const $  = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
+  /* Analytics is optional: analytics.js defines this even when GA4 is off. */
+  const track = (name, params) => {
+    if(typeof window.ReELTrack === 'function') window.ReELTrack(name, params);
+  };
+  const enquirySource = () => {
+    try { return sessionStorage.getItem('reel_enquiry_source') || ''; }
+    catch(e){ return ''; }
+  };
+
   const yearEl = $('#year');
   if(yearEl) yearEl.textContent = new Date().getFullYear();
 
@@ -437,12 +446,21 @@ document.addEventListener('DOMContentLoaded', () => {
       .map(n => form.elements[n])
       .filter(Boolean);
 
+    let started = false;
+    function markStarted(){
+      if(started) return;
+      started = true;
+      track('contact_started', { source_page: enquirySource() });
+    }
+
     // Clear a field's error as soon as the visitor starts fixing it.
     fields.forEach(input => {
       input.addEventListener('input', () => {
+        markStarted();
         if(input.getAttribute('aria-invalid') === 'true') validateField(input);
       });
       input.addEventListener('change', () => {
+        markStarted();
         if(input.getAttribute('aria-invalid') === 'true') validateField(input);
       });
     });
@@ -486,6 +504,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const out  = await res.json().catch(() => ({}));
 
         if(res.ok && String(out.success) === 'true'){
+          track('contact_submitted', {
+            service: data.service || '',
+            source_page: enquirySource()
+          });
           form.reset();
           setMessage(`Thank you. Your enquiry is on its way. We will reply to ${data.email} shortly.`, 'success');
         }else{

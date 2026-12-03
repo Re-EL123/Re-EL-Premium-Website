@@ -10,10 +10,12 @@ propagated to every page the next time you run it.
 """
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.re-el.co.za"
+TODAY = date.today().isoformat()
 SRC = (ROOT / "index.html").read_text(encoding="utf-8")
 
 
@@ -69,6 +71,39 @@ def breadcrumb_ld(path, trail):
     }
 
 
+def organization_ld():
+    """The same entity as the homepage graph, defined on every page."""
+    return {
+        "@type": ["Organization", "LocalBusiness"],
+        "@id": SITE + "/#organization",
+        "name": "Re-EL Branding & Technologies",
+        "alternateName": "Re-EL",
+        "url": SITE + "/",
+        "description": "Re-EL designs, builds and supports software, web, automation, integration and AI solutions that turn business problems into scalable technology.",
+        "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/icon-512.png",
+                 "width": 512, "height": 512},
+        "image": SITE + "/assets/img/og-image.png",
+        "email": "info@re-el.co.za",
+        "telephone": "+27-81-386-4024",
+        "priceRange": "R1,500+",
+        # Re-EL publishes no public street address. Add a PostalAddress here
+        # if there is ever a premises customers can actually visit.
+        "areaServed": {"@type": "Country", "name": "South Africa"},
+        "sameAs": ["https://github.com/Re-EL123"],
+    }
+
+
+def website_ld():
+    return {
+        "@type": "WebSite",
+        "@id": SITE + "/#website",
+        "url": SITE + "/",
+        "name": "Re-EL",
+        "inLanguage": "en-ZA",
+        "publisher": {"@id": SITE + "/#organization"},
+    }
+
+
 def crumbs(trail):
     """trail = [(label, href), ...] without Home."""
     out = ['<nav class="breadcrumb container" aria-label="Breadcrumb"><ol>']
@@ -101,6 +136,25 @@ def cards(items):
 def page(path, title, description, body, ld_nodes, og_type="website"):
     """Assemble a complete HTML document."""
     canonical = SITE + path
+
+    graph = [organization_ld(), website_ld()]
+    for node in ld_nodes:
+        graph.append(node)
+    webpage = next((n for n in graph if n.get("@type") == "WebPage"), None)
+    if webpage is None:
+        graph.append({
+            "@type": "WebPage",
+            "@id": canonical + "#webpage",
+            "url": canonical,
+            "name": title,
+            "dateModified": TODAY,
+            "inLanguage": "en-ZA",
+            "isPartOf": {"@id": SITE + "/#website"},
+            "about": {"@id": SITE + "/#organization"},
+        })
+    else:
+        webpage.setdefault("dateModified", TODAY)
+
     head = [
         HEAD_BASE,
         f"<title>{esc(title)}</title>",
@@ -135,7 +189,7 @@ def page(path, title, description, body, ld_nodes, og_type="website"):
         localize(ASSETS),
         "<!-- Structured data -->",
         '<script type="application/ld+json">',
-        json.dumps({"@context": "https://schema.org", "@graph": ld_nodes},
+        json.dumps({"@context": "https://schema.org", "@graph": graph},
                    ensure_ascii=False, indent=2),
         "</script>",
         "</head>",
@@ -345,6 +399,14 @@ SERVICES = [
     ),
 ]
 
+# Published starting prices, reused in Service schema on each service page.
+SERVICE_PRICES = {
+    "software-development": "5000",
+    "web-development": "2500",
+    "automation": "1500",
+    "tech-support": "2500",
+}
+
 WORK = [
     dict(
         slug="clock-kit", name="Clock-Kit", marker="work-clockkit-poster.jpg",
@@ -536,17 +598,25 @@ def build_service(s, all_services):
   </section>
 </main>"""
 
-    ld = [
-        breadcrumb_ld(path, trail),
-        {
-            "@type": "Service",
-            "@id": f"{SITE}{path}#service",
-            "name": s["name"],
-            "serviceType": s["name"],
-            "description": s["lead"],
-            "provider": {"@id": SITE + "/#organization"},
-        },
-    ]
+    service_node = {
+        "@type": "Service",
+        "@id": f"{SITE}{path}#service",
+        "name": s["name"],
+        "serviceType": s["name"] + " in South Africa",
+        "description": s["desc"],
+        "provider": {"@id": SITE + "/#organization"},
+        "areaServed": {"@type": "Country", "name": "South Africa"},
+        "url": SITE + path,
+    }
+    if s["slug"] in SERVICE_PRICES:
+        service_node["offers"] = {
+            "@type": "Offer",
+            "lowPrice": SERVICE_PRICES[s["slug"]],
+            "priceCurrency": "ZAR",
+            "url": SITE + "/#pricing",
+        }
+
+    ld = [breadcrumb_ld(path, trail), service_node]
     return page(path, s["title"], s["desc"], body, ld)
 
 
@@ -1092,12 +1162,9 @@ def build_service_icon_map():
 
 
 
-TODAY = "2026-11-07"
-
-
 def build_sitemap():
     """Regenerate sitemap.xml from the page list. Utility pages are excluded."""
-    urls = [(f"/", "1.0", "monthly", "2026-11-07"),
+    urls = [(f"/", "1.0", "monthly", TODAY),
             ("/products/", "0.95", "monthly", TODAY),
             ("/results/", "0.9", "monthly", TODAY),
             ("/services/", "0.9", "monthly", TODAY),

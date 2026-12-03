@@ -1,4 +1,4 @@
-# Re-EL Official Website — Full Product & Design Specification
+# Re-EL Official Website: Full Product & Design Specification
 
 The official Re-EL website should be positioned as a **technology company website first**, rather than simply a freelance portfolio. The objective is to make Re-EL look capable of handling **business software, websites, automation, integrations, technical support and digital transformation projects** for companies.
 
@@ -523,7 +523,7 @@ The ONLINE indicator pulses subtly.
 
 ---
 
-# 16. SECTION — "WHAT WE BUILD"
+# 16. SECTION: "WHAT WE BUILD"
 
 Headline:
 
@@ -592,7 +592,7 @@ Hover:
 
 ---
 
-# 18. SECTION — TECHNOLOGY STACK
+# 18. SECTION: TECHNOLOGY STACK
 
 Make this visually impressive.
 
@@ -635,7 +635,7 @@ The lines slowly move.
 
 ---
 
-# 19. SECTION — FEATURED WORK
+# 19. SECTION: FEATURED WORK
 
 This is extremely important for converting companies.
 
@@ -724,7 +724,7 @@ This will make Re-EL look much more credible to corporate clients.
 
 ---
 
-# 22. SECTION — HOW WE WORK
+# 22. SECTION: HOW WE WORK
 
 Create a large animated timeline.
 
@@ -759,7 +759,7 @@ A gold energy line travels through each stage.
 
 ---
 
-# 23. SECTION — WHY RE-EL
+# 23. SECTION: WHY RE-EL
 
 Use six principles:
 
@@ -814,7 +814,7 @@ This is where the scarab becomes meaningful.
 
 Possible concept:
 
-> **The scarab represents movement, transformation and the continuous creation of value. Re-EL applies the same principle to technology — taking ideas, challenges and processes and turning them into useful digital systems.**
+> **The scarab represents movement, transformation and the continuous creation of value. Re-EL applies the same principle to technology: taking ideas, challenges and processes and turning them into useful digital systems.**
 
 Visual:
 
@@ -1126,7 +1126,7 @@ Then transition into the homepage.
 
 Important:
 
-**Maximum duration ~1.5–2 seconds.**
+**Maximum duration ~1.5 to 2 seconds.**
 
 Don't force returning visitors through a long loading animation.
 

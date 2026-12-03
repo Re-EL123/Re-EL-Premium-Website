@@ -89,7 +89,10 @@ def organization_ld():
         # Re-EL publishes no public street address. Add a PostalAddress here
         # if there is ever a premises customers can actually visit.
         "areaServed": {"@type": "Country", "name": "South Africa"},
-        "sameAs": ["https://github.com/Re-EL123"],
+        "sameAs": [
+            "https://github.com/Re-EL123",
+            "https://www.google.com/maps/place/?q=place_id:ChIJGewHGuZDoSIRIAemzCgvq78",
+        ],
     }
 
 

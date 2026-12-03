@@ -64,6 +64,16 @@ def check_pages():
     print(f"pages: {len(pages)} HTML files checked")
 
 
+def check_local():
+    home = (ROOT / "index.html").read_text(encoding="utf-8")
+    if "ChIJGewHGuZDoSIRIAemzCgvq78" not in home:
+        errors.append("Google Business Profile place ID missing from homepage schema")
+    if "g.page/r/CSAHpswoL6u_EBM/review" not in home:
+        errors.append("Google review link missing from homepage footer")
+    if "LocalBusiness" not in home:
+        errors.append("LocalBusiness type missing from homepage schema")
+
+
 def check_analytics():
     path = ROOT / "assets" / "js" / "analytics.js"
     if not path.is_file():
@@ -81,6 +91,7 @@ def check_analytics():
 def main():
     check_sitemap()
     check_pages()
+    check_local()
     check_analytics()
     for message in warnings:
         print(f"WARN  {message}")

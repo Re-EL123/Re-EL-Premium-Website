@@ -273,6 +273,7 @@ SERVICES = [
             ("Data & reporting", "Structured storage, audit trails and reporting views that answer real questions."),
         ],
         related_note="Scope, complexity and requirements drive the estimate. Applications start at R5,000.",
+        related=["custom-software-vs-off-the-shelf", "website-cost-south-africa"],
     ),
     dict(
         slug="web-development", name="Web Development",
@@ -292,6 +293,7 @@ SERVICES = [
             ("Performance & SEO", "Core Web Vitals, semantic headings, metadata and schema markup built in from the start."),
         ],
         related_note="Websites start at R2,500.",
+        related=["website-cost-south-africa", "choose-web-development-company-south-africa"],
     ),
     dict(
         slug="automation", name="Automation",
@@ -309,6 +311,7 @@ SERVICES = [
             ("System-to-system sync", "Keeping records consistent across the tools you already pay for."),
         ],
         related_note="Automation projects start at R1,500.",
+        related=["custom-software-vs-off-the-shelf"],
     ),
     dict(
         slug="api-integration", name="API & Integration",
@@ -326,6 +329,7 @@ SERVICES = [
             ("Third-party APIs", "Shipping, accounting, communications and any service with a documented API."),
         ],
         related_note="Integration work is quoted per connection. Applications start at R5,000.",
+        related=["custom-software-vs-off-the-shelf"],
     ),
     dict(
         slug="tech-support", name="Tech Support",
@@ -343,6 +347,7 @@ SERVICES = [
             ("Continuous improvement", "Small, regular releases so the product keeps moving instead of piling up."),
         ],
         related_note="Support starts at R2,500 per month.",
+        related=["choose-web-development-company-south-africa"],
     ),
     dict(
         slug="ui-ux-design", name="UI / UX Design",
@@ -362,6 +367,7 @@ SERVICES = [
             ("Design systems", "Documented, reusable components so the tenth screen is consistent with the first."),
         ],
         related_note="Design is scoped together with the build. Quote on request.",
+        related=["ui-ux-design-services-south-africa", "choose-web-development-company-south-africa"],
     ),
     dict(
         slug="business-email", name="Business Email",
@@ -394,6 +400,7 @@ SERVICES = [
             ("Company setup packs", "Documents styled to match your profile."),
         ],
         related_note="Profiles are quoted per project.",
+        related=["reel-brand-identity-case-study"],
     ),
     dict(
         slug="branding", name="Branding & Graphics",
@@ -410,6 +417,7 @@ SERVICES = [
             ("Brand identity", "Consistent colours, fonts and files across everything."),
         ],
         related_note="Design is quoted per project.",
+        related=["logo-design-south-africa", "logo-design-prices-south-africa", "reel-brand-identity-case-study"],
     ),
 ]
 
@@ -549,7 +557,206 @@ POSTS = [
   <li>What happens today instead.</li>
   <li>When you need it by, if that date is real.</li>
 </ul>
+
+<h2>Common questions</h2>
+<p><strong>How much does a website cost in South Africa?</strong> Re-EL websites start at R2,500, applications at R5,000, automation at R1,500 and support at R2,500 per month. The final figure depends on scope, integrations and content readiness.</p>
+<p><strong>What is included in the starting price?</strong> Semantic markup, accessible components, self-hosted assets, Core Web Vitals work, metadata and structured data. Every quote is scoped to the brief rather than a fixed package.</p>
+<p><strong>Do you offer website maintenance?</strong> Yes. Ongoing maintenance, bug fixing and optimisation start at R2,500 per month. See the <a href="/services/tech-support/">tech support page</a> for details.</p>
+
+<h2>Related reading</h2>
+<ul>
+  <li><a href="/insights/choose-web-development-company-south-africa/">How to choose a web development company in South Africa</a></li>
+  <li><a href="/insights/custom-software-vs-off-the-shelf/">Custom software vs off-the-shelf</a></li>
+  <li><a href="/insights/ui-ux-design-services-south-africa/">What UI/UX design services include</a></li>
+</ul>
+
 <p>That is enough for a scoping conversation and a dated schedule with the quote. <a href="/#contact">Start a project</a>, message Re-EL on <a href="https://wa.me/27813864024" target="_blank" rel="noopener">WhatsApp</a>, or read more on the <a href="/services/">services pages</a>.</p>
+""",
+        faq=[
+            ("How much does a website cost in South Africa?",
+             "Re-EL websites start at R2,500, applications at R5,000, automation at R1,500 and support at R2,500 per month. The final figure depends on scope, integrations and content readiness."),
+            ("What is included in the starting price?",
+             "Semantic markup, accessible components, self-hosted assets, Core Web Vitals work, metadata and structured data. Every quote is scoped to the brief rather than a fixed package."),
+            ("Do you offer website maintenance?",
+             "Yes. Ongoing maintenance, bug fixing and optimisation start at R2,500 per month. See the <a href=\"/services/tech-support/\">tech support page</a> for details."),
+        ],
+    ),
+    dict(
+        slug="ui-ux-design-services-south-africa",
+        title="UI/UX Design Services in South Africa: What You Actually Get",
+        desc="A practical guide to UI/UX design services in South Africa: what is included, why it matters, and how Re-EL designs interfaces that actually ship.",
+        date="2026-12-04", date_display="4 December 2026", reading="6 min read",
+        body="""
+<h2>What UI/UX design services include</h2>
+<p>UI/UX design services are the decisions that determine whether someone can complete a task without stopping to think. In practice that means interface design, user flows, information architecture, prototyping and a documented design system your team can keep using.</p>
+<ul>
+  <li><strong>Interface design</strong>: layout, type, colour and components built from your brand rather than a theme.</li>
+  <li><strong>User experience</strong>: the order of steps, the language on each screen and the path a person takes to finish.</li>
+  <li><strong>Prototyping</strong>: clickable flows used to settle arguments before engineering starts.</li>
+  <li><strong>Design systems</strong>: reusable components so the tenth screen matches the first.</li>
+  <li><strong>Accessibility</strong>: keyboard behaviour, focus states, contrast and empty/error states designed up front.</li>
+</ul>
+
+<h2>Why it matters for South African businesses</h2>
+<p>Most customers arrive on a phone, often on a metered connection. A heavy, confused interface costs you the enquiry before anyone reads your copy. Good design here is not decoration; it is the difference between a form that gets completed and one that gets abandoned. Our <a href="/services/web-development/">web development team</a> builds the same performance and accessibility checks into every page.</p>
+
+<h2>UI design vs UX design</h2>
+<p>UI is what the product looks and feels like. UX is how easily someone gets what they came for. You need both: a beautiful flow that confuses people fails, and a perfectly logical flow nobody trusts fails too. We design in the browser as well as on the canvas, so what is approved is what ships.</p>
+
+<h2>What do UI/UX design services cost?</h2>
+<p>Re-EL scopes design together with the build rather than selling it as a standalone rate card. The number depends on the number of screens, the complexity of the flows and whether a design system already exists. Ask for a scoped quote and you will get a dated schedule with it. Our <a href="/insights/website-cost-south-africa/">website cost guide</a> explains the same pricing approach for web projects.</p>
+
+<h2>How to choose a UI/UX partner</h2>
+<p>Look for real case studies, not mood boards. Ask to see empty states and error states, ask how accessibility is handled, and ask whether the designers work with engineers. A portfolio of pretty screens tells you very little about whether the product works.</p>
+
+<p>Read more on our <a href="/services/ui-ux-design/">UI/UX design services page</a>, or <a href="/#contact">send Re-EL a brief</a> for a scoped quote.</p>
+""",
+    ),
+    dict(
+        slug="choose-web-development-company-south-africa",
+        title="How to Choose a Web Development Company in South Africa",
+        desc="A practical checklist for choosing a web development company in South Africa: portfolio, process, performance, accessibility, pricing and support after launch.",
+        date="2026-12-04", date_display="4 December 2026", reading="6 min read",
+        body="""
+<h2>Start with the problem, not the technology</h2>
+<p>Before comparing web developers in South Africa, write down what the site has to do: generate enquiries, explain a service, sell a product or support customers. A company that starts by asking about that outcome is more useful than one that starts with a framework.</p>
+
+<h2>Check the work, not the sales deck</h2>
+<p>Open previous sites on a phone. Do they load quickly? Can you read the text? Is it clear what the business does within ten seconds? A portfolio is only useful when you actually use it. You can see what Re-EL has built on our <a href="/work/">work page</a> and on the <a href="/services/web-development/">web development page</a>.</p>
+
+<h2>Ask about performance and accessibility</h2>
+<p>Ask how images and fonts are served, whether the markup is semantic, and how keyboard users move through the site. If nobody can answer those questions, the site will be slow and hard to use no matter how good the mockup looked.</p>
+
+<h2>Ask what happens after launch</h2>
+<p>Deployment is the beginning of real use, not the end of the project. Dependencies age, content goes stale and bugs surface once a hundred people are on the site. Ask about maintenance and response times up front. Re-EL support starts at R2,500 per month; see <a href="/services/tech-support/">tech support</a>.</p>
+
+<h2>Understand the price</h2>
+<p>Corporate websites from Re-EL start at R2,500 and web applications at R5,000. The number moves with scope, integrations and how ready your content is. Our <a href="/insights/website-cost-south-africa/">website cost guide</a> breaks those factors down honestly.</p>
+
+<h2>Questions to ask before you sign</h2>
+<ul>
+  <li>Who owns the code, the design files and the domain?</li>
+  <li>What exactly is included in the quote, and what would cost extra?</li>
+  <li>How will you update content after launch?</li>
+  <li>What happens if the site breaks on a Friday afternoon?</li>
+  <li>Can I speak to a previous client?</li>
+</ul>
+
+<p>Those questions separate a web development company from a template reseller. If you want a second opinion on a brief, <a href="/#contact">send it to Re-EL</a> or message us on <a href="https://wa.me/27813864024" target="_blank" rel="noopener">WhatsApp</a>.</p>
+""",
+    ),
+    dict(
+        slug="custom-software-vs-off-the-shelf",
+        title="Custom Software vs Off-the-Shelf: A South African Guide",
+        desc="When custom software development makes sense and when an off-the-shelf tool is enough. A practical guide from Re-EL's South African development team.",
+        date="2026-12-04", date_display="4 December 2026", reading="6 min read",
+        body="""
+<h2>The question to ask first</h2>
+<p>Does the tool fit how your business works, or will your business have to change to fit the tool? That single question decides most custom software vs off-the-shelf conversations.</p>
+
+<h2>When off-the-shelf wins</h2>
+<p>If your process is ordinary, the tool is mature and the cost is modest, buy it. Email, accounting, basic CRM and scheduling are solved problems. Paying someone to rebuild them is rarely good business.</p>
+
+<h2>When custom software wins</h2>
+<p>Custom development earns its cost when the process is genuinely yours: approvals with your rules, records that must connect to your other systems, reporting nobody else can produce, or a customer experience that is part of your competitive advantage. You also own the result instead of renting it. See <a href="/services/software-development/">custom software development</a>.</p>
+
+<h2>The middle option: connect what you already have</h2>
+<p>Often the answer is neither a rebuild nor another subscription. A well-built integration moves data between the tools you already pay for and removes the manual copying in between. Re-EL does that through <a href="/services/api-integration/">API and system integration</a> and <a href="/services/automation/">workflow automation</a>.</p>
+
+<h2>What does custom software development cost in South Africa?</h2>
+<p>Re-EL applications start at R5,000. Scope, complexity and integrations drive the final figure, and every quote comes with a dated schedule. The <a href="/insights/website-cost-south-africa/">website cost guide</a> explains the same approach for web work.</p>
+
+<h2>How to decide</h2>
+<ol>
+  <li>Write down the process as it actually happens today.</li>
+  <li>Mark the steps where people copy, re-type or chase information.</li>
+  <li>Check whether an existing tool solves those steps without changing the process.</li>
+  <li>If it does not, scope the smallest system that fixes them.</li>
+  <li>Start there and improve it later rather than building everything at once.</li>
+</ol>
+
+<p>Whether you are in Johannesburg, Cape Town or elsewhere in South Africa, <a href="/#contact">send Re-EL the brief</a> and we will tell you honestly whether custom, off-the-shelf or an integration is the right call.</p>
+""",
+    ),
+    dict(
+        slug="logo-design-south-africa",
+        title="Logo Design in South Africa: Cost, Deliverables and What to Ask",
+        desc="What to expect from logo design in South Africa: deliverables, files, timelines and the questions to ask before you commission a brand identity.",
+        date="2026-12-04", date_display="4 December 2026", reading="5 min read",
+        body="""
+<h2>What you should receive</h2>
+<p>A logo is a system, not one image. A proper package includes the primary mark, simplified and monochrome versions, a clear-space rule, agreed colours and typography, and the source files you can actually edit. If you only receive a JPEG, you do not own a usable brand.</p>
+
+<h2>Logo design vs brand identity</h2>
+<p>A logo identifies you. A brand identity is the consistent way colour, type, imagery and language work together everywhere: the site, the proposal, the signage and the quote. Re-EL's <a href="/services/branding/">branding and graphic design service</a> covers the full identity, and our own <a href="/insights/reel-brand-identity-case-study/">brand identity case study</a> shows how a mark becomes a system.</p>
+
+<h2>What affects the price</h2>
+<p>There is no honest fixed price for identity work without a brief. The number moves with the number of concepts, the depth of the system and the number of applications you need. Re-EL quotes each branding project; the <a href="/insights/logo-design-prices-south-africa/">logo pricing guide</a> explains what moves the number.</p>
+
+<h2>Working across South Africa</h2>
+<p>Re-EL works with businesses across South Africa, including Cape Town, Johannesburg and Gauteng, remotely. You do not need a designer in the same city; you need clear briefs, shared files and a process that shows you the work before it is final.</p>
+
+<h2>Questions to ask a designer</h2>
+<ul>
+  <li>Will I get the source files, and in what formats?</li>
+  <li>Does the mark work in one colour and at favicon size?</li>
+  <li>How many revision rounds are included?</li>
+  <li>Who owns the copyright once the invoice is paid?</li>
+  <li>Can the identity extend to a website and a company profile?</li>
+</ul>
+
+<p>Ready to start? <a href="/#contact">Send Re-EL a brief</a> or read more about <a href="/services/company-profiles/">company profiles</a>.</p>
+""",
+    ),
+    dict(
+        slug="logo-design-prices-south-africa",
+        title="Logo Design Prices in South Africa: What Moves the Number",
+        desc="A South African guide to logo design pricing: scope, deliverables and revisions, and why Re-EL quotes each branding project instead of publishing a fixed rate card.",
+        date="2026-12-04", date_display="4 December 2026", reading="5 min read",
+        body="""
+<h2>Why there is no single price</h2>
+<p>Logo design prices in South Africa vary because the briefs vary. A single mark for a side project and a full identity for a company that is about to tender for work are not the same object. Any fixed number quoted without seeing the brief is a guess.</p>
+
+<h2>What moves the number</h2>
+<ul>
+  <li><strong>Scope</strong>: one mark, or a mark plus typography, colour system and usage rules.</li>
+  <li><strong>Deliverables</strong>: logo files only, or business cards, profiles, signage and a website to match.</li>
+  <li><strong>Revisions</strong>: how many rounds are included and how decisions get made.</li>
+  <li><strong>Research and originality</strong>: a mark that has to be distinctive takes more work than a template edit.</li>
+</ul>
+
+<h2>What to compare in a quote</h2>
+<p>Compare what you receive, not just the headline number. Ask about source files, monochrome versions, clear-space rules and ownership. A cheaper quote that leaves you with a single JPEG costs more later. Our <a href="/insights/logo-design-south-africa/">logo design guide</a> lists the full deliverable checklist.</p>
+
+<h2>How Re-EL prices branding</h2>
+<p>Branding and graphics are quoted per project. You get a scoped quote and a dated schedule, the same way we price <a href="/insights/website-cost-south-africa/">websites</a> and <a href="/services/software-development/">applications</a>. There is no hidden package you have to buy into.</p>
+
+<h2>Get an accurate number</h2>
+<p>Tell us what the identity has to work on, who will see it and when you need it. Then <a href="/#contact">send Re-EL the brief</a> or message us on <a href="https://wa.me/27813864024" target="_blank" rel="noopener">WhatsApp</a>. See the <a href="/services/branding/">branding service page</a> for what is included.</p>
+""",
+    ),
+    dict(
+        slug="reel-brand-identity-case-study",
+        title="Building the Re-EL Identity: A Branding Case Study",
+        desc="How the Re-EL scarab, sun and technology system was built: the thinking, the visual language and the files that keep a brand consistent.",
+        date="2026-12-04", date_display="4 December 2026", reading="5 min read",
+        body="""
+<h2>The brief</h2>
+<p>Re-EL needed to look like a technology company capable of business software, websites, automation and support, not a freelance portfolio. The identity had to feel South African without falling into cliche, and it had to work from a favicon up to a full proposal.</p>
+
+<h2>The idea: scarab, sun and movement</h2>
+<p>The scarab represents movement, transformation and the continuous creation of value. Paired with a golden sun arc, it becomes a visual metaphor for taking an idea through design and code to a working system. That metaphor still drives the site's motion language: orbital paths, energy lines and connected nodes.</p>
+
+<h2>From mark to system</h2>
+<p>A single symbol is not an identity. The system defines the palette, the typography pairing, the geometric motifs and the rules for using them. Re-EL uses deep navy, slate, gold, white and black, with Space Grotesk for display, Inter for body and a monospace face for technical labels. The result is recognisable even when the logo is absent.</p>
+
+<h2>What a client brand package includes</h2>
+<p>The same approach applies to client work: a primary mark and variants, a colour and type system, source files, usage rules and the applications the business actually needs, from a <a href="/services/company-profiles/">company profile</a> to a website. See the <a href="/services/branding/">branding and graphics service</a> for the full scope.</p>
+
+<h2>Why it matters commercially</h2>
+<p>Before a client reads a word, they judge the logo and the look. A consistent identity makes a small team look capable and makes a proposal easier to trust. That is the job the Re-EL identity does every day.</p>
+
+<p>Want an identity with that level of consistency? <a href="/#contact">Send Re-EL a brief</a>.</p>
 """,
     ),
 ]
@@ -573,6 +780,10 @@ def build_service(s, all_services):
 
     others = [(o["name"], o["lead"], f"/services/{o['slug']}/")
               for o in all_services if o["slug"] != s["slug"]]
+    reading = [p for p in POSTS if p["slug"] in s.get("related", [])]
+    related_cards = (cards([("Insight", p["title"], p["desc"],
+                             f"/insights/{p['slug']}/") for p in reading])
+                     if reading else "")
 
     body = f"""<main id="main">
 {crumbs(trail)}
@@ -603,6 +814,14 @@ def build_service(s, all_services):
     </div>
   </section>
 
+{f'''  <section class="section section-light">
+    <div class="container">
+      <p class="eyebrow" data-reveal>RELATED READING</p>
+      <h2 class="section-title" data-reveal="split">Guides that go deeper.</h2>
+      {related_cards}
+    </div>
+  </section>
+''' if related_cards else ''}
   <section class="cta-section page-cta">
     <div class="container">
       <h2 data-reveal>Have a technology problem?</h2>
@@ -893,6 +1112,17 @@ def build_post(p):
             "mainEntityOfPage": {"@id": SITE + path},
         },
     ]
+    if p.get("faq"):
+        ld.append({
+            "@type": "FAQPage",
+            "@id": SITE + path + "#faq",
+            "mainEntity": [
+                {"@type": "Question", "name": q,
+                 "acceptedAnswer": {"@type": "Answer",
+                                    "text": re.sub(r"<[^>]+>", "", a)}}
+                for q, a in p["faq"]
+            ],
+        })
     return page(path, p["title"] + " | Re-EL", p["desc"], body, ld, og_type="article")
 
 

@@ -801,6 +801,9 @@ input,select,textarea{font-family:inherit;}
 .nav-drop{position:relative;}
 .nav-drop-menu{position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%) translateY(8px);background:#0F1730;border:1px solid var(--re-line);border-radius:14px;padding:14px;min-width:280px;display:none;box-shadow:0 24px 60px rgba(0,0,0,.5);}
 .nav-drop:hover .nav-drop-menu,.nav-drop:focus-within .nav-drop-menu{display:block;}
+/* Invisible bridge across the 14px gap: the pointer stays inside .nav-drop
+   while travelling from the trigger down to the product links. */
+.nav-drop-menu::before{content:'';position:absolute;left:-20px;right:-20px;top:-26px;height:26px;}
 .nav-drop-menu a{display:block;padding:10px 14px;border-radius:10px;color:var(--re-white-soft);}
 .nav-drop-menu a:hover{background:rgba(214,174,1,.08);color:var(--re-white);}
 .nav-drop-menu a small{display:block;font-family:var(--font-mono);font-size:.68rem;color:var(--re-yellow);text-transform:uppercase;letter-spacing:.1em;}

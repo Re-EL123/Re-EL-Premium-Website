@@ -140,6 +140,13 @@ def page(path, title, description, body, ld_nodes, og_type="website"):
     """Assemble a complete HTML document."""
     canonical = SITE + path
 
+    # Generated pages share the homepage's nav and footer. Put their content
+    # on the same light palette by reusing the homepage's .section-light.
+    body = body.replace('<section class="section section-dark">',
+                        '<section class="section section-light section-dark">')
+    body = body.replace('<section class="section">',
+                        '<section class="section section-light">')
+
     graph = [organization_ld(), website_ld()]
     for node in ld_nodes:
         graph.append(node)

@@ -1390,3 +1390,85 @@ h2,.section-title{font-size:clamp(1.6rem,4.6vw,2.8rem);}
   .mobile-menu nav a{font-size:1.6rem;}
   .mobile-menu-footer{margin-top:24px;}
 }
+
+/* ============================================================
+   SUBPAGES : same light palette as the homepage (V4)
+   Generated pages already share the homepage nav and footer. This
+   block brings their <main> content onto the same white / pale-blue
+   / navy / gold system instead of the old dark canvas.
+   ============================================================ */
+main#main{background:#FFFFFF;color:#0A1224;}
+
+/* Breadcrumb + page hero */
+main#main .breadcrumb{background:#FFFFFF;}
+main#main .breadcrumb li,
+main#main .breadcrumb a{color:#5A6B8C;}
+main#main .breadcrumb a:hover{color:var(--re-blue);}
+main#main .breadcrumb li + li::before{color:#CBD7EF;}
+main#main .breadcrumb [aria-current]{color:var(--re-navy);font-weight:600;}
+main#main .page-hero{
+  background:linear-gradient(180deg,rgba(255,255,255,.92) 0%,rgba(244,247,255,.88) 100%),
+             url("/assets/img/bg-contact.jpg") center/cover no-repeat;
+}
+main#main .page-hero h1,
+main#main .page-hero h2,
+main#main .page-hero h3,
+main#main .prose h2,
+main#main .prose h3{color:#0A1224;}
+main#main .page-hero .lead,
+main#main .prose p,
+main#main .prose ul,
+main#main .prose li{color:#3B4A6B;}
+main#main .prose strong{color:#0A1224;}
+main#main .prose a{color:var(--re-blue);}
+main#main .prose li::marker{color:var(--re-yellow);}
+main#main .eyebrow{color:var(--re-blue);}
+main#main .page-icon,
+main#main .page-icon svg{color:var(--re-blue);}
+main#main .hero-tags span{border-color:#CBD7EF;color:#2F4A7A;background:#F4F7FF;}
+
+/* Alternating light sections, as on the homepage */
+main#main .section.section-light{
+  background:linear-gradient(180deg,rgba(244,247,255,.96) 0%,rgba(244,247,255,.88) 100%),
+             url("/assets/img/bg-process.jpg") center/cover no-repeat;
+}
+main#main .section.section-light.section-dark{
+  background:linear-gradient(180deg,rgba(247,249,255,.96) 0%,rgba(255,255,255,.9) 100%),
+             url("/assets/img/bg-results.jpg") center/cover no-repeat;
+}
+
+/* Cards, steps and lists */
+main#main .info-card{background:#FFFFFF;border-color:#E1E8F5;box-shadow:0 8px 28px rgba(15,23,48,.06);}
+main#main .info-card:hover{background:#F8FAFF;border-color:#CBD7EF;}
+main#main .info-card .card-kicker{color:var(--re-blue);}
+main#main .info-card h3{color:#0A1224;}
+main#main .info-card p{color:#3B4A6B;}
+main#main .info-card .card-arrow{color:var(--re-blue);}
+main#main .step3{border-top-color:var(--re-blue);}
+main#main .step3 .s-num{color:var(--re-blue);}
+main#main .step3 h3{color:#0A1224;}
+main#main .step3 p{color:#3B4A6B;}
+main#main .aud h3,
+main#main .qcheck h3,
+main#main .product-info h3{color:#0A1224;}
+main#main .support-list li{color:#3B4A6B;border-color:#E6EBF5;}
+main#main .support-list i{background:var(--re-blue);}
+main#main .stat strong{color:var(--re-blue);}
+main#main .stat span{color:#5A6B8C;}
+main#main .stat [data-count]{color:inherit;}
+main#main .before-after{border-color:#E1E8F5;}
+main#main .ba h4{color:var(--re-blue);}
+main#main .ba li{color:#3B4A6B;border-color:#E6EBF5;}
+main#main .work-link{color:var(--re-blue);}
+main#main .work-link-ext{color:#3B4A6B;}
+
+/* Closing CTA + buttons */
+main#main .cta-section.page-cta{
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFF8E1 100%);
+  color:#0A1224;
+}
+main#main .cta-section.page-cta h2{color:#0A1224;}
+main#main .cta-section.page-cta p{color:#3B4A6B;}
+main#main .btn-ghost{border-color:#1E3A6E;color:#1E3A6E;}
+main#main .btn-ghost:hover{border-color:var(--re-blue);color:var(--re-blue);}
+main#main .btn-primary{background:var(--re-yellow);color:var(--re-black);}
